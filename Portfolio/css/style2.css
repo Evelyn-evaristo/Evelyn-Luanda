@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding-top: 110px;
+    
+    background:
+        radial-gradient(1200px 600px at 20% 10%, rgba(130, 77, 255, 0.16), transparent 60%),
+        radial-gradient(900px 500px at 80% 30%, rgba(214, 131, 115, 0.10), transparent 55%),
+        linear-gradient(180deg, #F6F4FF 0%, #EEEAFD 60%, #F6F1EB 100%);
+}
+
+:root {
+    --bg: #F6F4FF;
+    --paper: #f6f1eb;
+    --ink: #0C1014;
+    --muted: #625F5A;
+    --accent: #8B5CF6;
+    --accentDark: #5B21B6;
+    --secundcolor: #9473c9;
+}
+
+.cabecalho {
+    background: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    align-items: center;
+
+    padding: 14px 22px;
+    height: 160px;
+}
+
+.header-main {
+    display: flex;
+    gap: 75%;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+#minha-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.social {
+    display: flex;
+    align-items:center;
+    gap: 22px;
+}
+
+.social a {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+}
+
+.social img {
+    width: 40px;
+    height: auto;
+    object-fit: contain;
+    
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.social a:hover img {
+    opacity: 1;
+    transform: rotate(-8deg) scale(1.1);
+}
+
+
+section {
+    padding: 40px 20px;
+    scroll-margin-top: 120px;
+}
+
+/** Voltar */
+
+.header-secondary {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    width: 100%;
+}
+
+.btn-voltar {
+    background: #1b1c1f;
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 16px;
+    border-radius: 12px;
+
+    font-family: "Barlow", sans-serif;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.btn-voltar:hover {
+    background: var(--accentDark);
+}
+
+/** Worker Safety */
+
+
+
+.btn-github {
+    background: #1b1c1f;
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 16px;
+    border-radius: 12px;
+
+    font-family: "Barlow", sans-serif;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.btn-github:hover {
+    background: var(--accentDark);
+}
+
+.desc {
+    font-family: "Barlow", sans-serif;
+    font-size: 18px;
+    color: rgba(12, 16, 20, 0.75);
+    line-height: 1.6;
+    margin: 18px 0 18px;
+}
+
+.desc-title {
+    font-family: "DM Serif Display", serif;
+    font-size: 44px;
+    color:#8B5CF6;
+    margin-bottom: 0px;
+}
+
+.desc-subtitle{
+    font-family: "DM Serif Display", serif;
+    margin: 0 0 10px;
+    color: var(--secundcolor);
+}
+
+.desc-github {
+    position: relative;
+    padding-top: 50px;
+    overflow: hidden;
+    padding-bottom: 50px;
+}
+
+.desc-creat {
+    position: relative;
+    padding-top: 50px;
+    overflow: hidden;
+
+}
+
+.desc-creat2 {
+    position: relative;
+    padding-top: 50px;
+    overflow: hidden;
+
+}
+
+.desc-two {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.desc-two img {
+    width: 290px;
+    height: auto;
+    border-radius: 28px;
+    border: 1px solid rgba(12, 16, 20, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 18px 40px rgba(12, 16, 20, 0.395);
+}
+
+.project {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.project-title {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 0px;
+}

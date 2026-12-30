@@ -1,1 +1,2 @@
 # Evelyn-Luanda
+Projeto de site de portfólio desenvolvido com HTML e CSS, com foco em design moderno, responsividade e experiência do usuário. O projeto apresenta uma interface interativa com navegação simples, seção de projetos com rolagem horizontal e área de apresentação pessoal.
